@@ -1,38 +1,20 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f7f6; color: #17332e; font-family: system-ui, sans-serif; }
+.app { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+h1 { font-size: 2.8rem; margin: 8px 0; letter-spacing: -0.05em; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .12em; color: #37655d; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 28px 0 16px; }
+.stats div { border: 1px solid #cddbd8; border-radius: 12px; background: white; padding: 16px; }
+.stats strong, .stats span { display: block; }
+.stats strong { font-size: 1.4rem; }
+.stats span { font-size: .85rem; color: #37655d; }
+progress { width: 100%; accent-color: #14796b; height: 14px; }
+.lesson { background: white; border: 1px solid #cddbd8; padding: 28px; border-radius: 16px; margin-top: 20px; }
+.options { display: grid; gap: 10px; }
+button { padding: 13px 18px; border: 1px solid #a4bdb7; border-radius: 9px; color: #17332e; background: white; font: inherit; text-align: left; cursor: pointer; }
+button:hover:not(:disabled), button.selected { border-color: #14796b; background: #e5f4ef; }
+button:focus-visible { outline: 3px solid #14796b; outline-offset: 3px; }
+button:disabled { cursor: default; }
+.next { background: #14796b; color: white; text-align: center; }
+.next:hover:not(:disabled) { background: #0c574d; color: white; }
+@media (max-width: 480px) { .app { padding-top: 24px; } .lesson { padding: 18px; } .stats div { padding: 12px; } }
